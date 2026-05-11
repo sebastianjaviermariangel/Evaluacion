@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Evaluacion de desempeño laboral</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <main class="contenedor">
+    <form id="EvalForm">
+        <h2>Evaluacion laboral</h2>
+
+        <label for="nombre">Colaborador:</label>
+        <input type="text" id="nombre" placeholder="Nombre Completo" required>
+   
+    <label for="cargo">Cargo:</label>
+    <input type="text" id="cargo" placeholder="Puesto" required>
+     </form>
+
+    <h2>Calcular Promedio</h2>
+    <div class="grid header">
+    <div>Nota (1-10)</div>
+    <div>Peso (%)</div>   
+
+  </div>
+<div class="grid row">
+    <input type="text" class="crit" value="Puntualidad" readonly>
+    <input type="number" class="nota" step="0.1">
+     <input type="number" class="peso">
+</div>
+<div class="grid row">
+    <input type="text" class="crit" value="Trabajo Equipo" readonly>
+    <input type="number" class="nota" step="0.1">
+    <input type="number" class="peso">
+</div>
+<div class="grid row">
+    <input type="text" class="crit" value="Calidad" readonly>
+    <input type="number" class="nota" step="0.1">
+    <input type="number" class="peso">
+</div>
+
+<div class="grid row">
+    <input type="text" class="crit" value="Productividad" readonly>
+    <input type="number" class="nota" step="0.1">
+    <input type="number" class="peso">
+</div>
+
+<div class="grid row">
+    <input type="text" class="crit" value="Iniciativa" readonly>
+    <input type="number" class="nota" step="0.1">
+    <input type="number" class="peso">        
+</div>
+
+<button type="button" id="buttonCalcular">Calcular Evaluacion</button>
+<div id="errorBox" class="error-msg"></div>
+
+<div id="ResultBox" class="result-area">
+    <p><strong>Empleado:</strong> <b id="outNom"></b></p>
+    <p><strong>Nota Final:</strong> <b id="outNota"></b></p>
+    <p><strong>Desempeño:</strong> <b id="outCat"></b></p>    
+</div>
+</main>
+  <script src="script.js"></script>
+</form> 
+</body>
+</html>
